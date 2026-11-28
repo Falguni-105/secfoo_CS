@@ -1,0 +1,27 @@
+{
+  "repo": "Falguni-105/secfoo_CS",
+  "generated_at": "2026-11-28T01:28:41Z",
+  "since": null,
+  "points": {
+    "hard": 10,
+    "medium": 6,
+    "low": 3
+  },
+  "levels": [
+    {
+      "name": "Gold",
+      "min_points": 100
+    },
+    {
+      "name": "Silver",
+      "min_points": 50
+    },
+    {
+      "name": "Bronze",
+      "min_points": 25
+    }
+  ],
+  "contributors": [],
+  "awards": [],
+  "needs_difficulty": []
+}
